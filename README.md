@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-9-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
+  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-14-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
   <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
   <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
 </p>
@@ -16,7 +16,7 @@ focus:
   - secure REST APIs (auth, roles, rate limiting)
   - how databases and protocols work under the hood
   - bots and small tools that save people time
-languages: [Python, JavaScript, SQL, Bash]
+languages: [C++, Python, JavaScript, SQL, Bash]
 ```
 
 ## 🛡 Security
@@ -43,6 +43,57 @@ timing-safe login, per-project roles, 404-not-403 against enumeration, token-buc
 </td>
 </tr>
 </table>
+
+## 🧬 Security tools in C++
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [pcap-sentry](https://github.com/aitanibadova-commits/pcap-sentry)
+Offline IDS for packet captures. Hand-written, bounds-checked decoders (Ethernet/VLAN, IPv4/6, TCP/UDP, ARP, DNS);
+detects port scans (SYN/NULL/FIN/XMAS), ARP spoofing, DNS tunneling, SYN floods, cleartext logins.
+
+`C++20` `no libpcap` `ASan + UBSan` `libFuzzer`
+
+</td>
+<td width="50%" valign="top">
+
+### [sigscan](https://github.com/aitanibadova-commits/sigscan)
+Signature scanner with its own YARA-like rule language (hex wildcards, nocase, wide, `at`, `N of them`).
+Aho–Corasick DFA, multithreaded, ~270 MB/s on 2 cores. Rules for webshells, reverse shells, miners, leaked keys.
+
+`C++20` `Aho–Corasick` `recursive-descent parser`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [binscope](https://github.com/aitanibadova-commits/binscope)
+Security triage for ELF and PE binaries: PIE / NX / RELRO / canary / FORTIFY, ASLR / DEP / CFG / GS,
+section entropy, packer detection, suspicious imports, explainable risk score.
+
+`C++20` `ELF` `PE` `checksec-like`
+
+</td>
+<td width="50%" valign="top">
+
+### [integrity-guard](https://github.com/aitanibadova-commits/integrity-guard)
+File integrity monitor (a small Tripwire / AIDE). SHA-256 and HMAC written from scratch and checked against
+NIST / RFC vectors, signed baselines, parallel hashing, setuid / world-writable alerts.
+
+`C++20` `crypto` `multithreading`
+
+</td>
+</tr>
+</table>
+
+## 📘 Guides
+
+### [linux-hardening-handbook](https://github.com/aitanibadova-commits/linux-hardening-handbook)
+A step-by-step guide to securing an Ubuntu / Debian server: SSH, nftables, sysctl, auditd, systemd sandboxing,
+fail2ban, backups and incident response, with configs validated in CI and a read-only `audit.sh` that checks it all.
 
 ## ⚙️ Systems & backend
 
@@ -81,6 +132,8 @@ progress sync, offline mode. Deployed on Cloudflare and Netlify.
 ## 🛠 Stack
 
 <p>
+  <img src="https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/asyncio-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="asyncio">
@@ -91,6 +144,7 @@ progress sync, offline mode. Deployed on Cloudflare and Netlify.
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
 </p>
