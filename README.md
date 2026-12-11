@@ -1,44 +1,108 @@
-<h1 align="center">Hi, I'm Maga 👋</h1>
-
 <p align="center">
-  <a href="https://github.com/aitanibadova-commits"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00B386&center=true&vCenter=true&width=520&lines=Python+%26+automation;Web+apps+in+plain+JavaScript;Telegram+bots;Learning+platforms+and+AI+tools" alt="Typing SVG"></a>
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Maga — security, backend, Python">
 </p>
 
-I build practical things: web apps, Telegram bots, Python tools that save time, and learning platforms.
-I like small, fast, dependency-light code that is easy to read and easy to deploy.
+<p align="center">
+  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-9-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
+  <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
+  <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
+</p>
 
-### 🚀 Featured projects
+```yaml
+name: Maga
+role: Cybersecurity engineer & Python backend developer
+focus:
+  - detecting attacks in logs and traffic
+  - secure REST APIs (auth, roles, rate limiting)
+  - how databases and protocols work under the hood
+  - bots and small tools that save people time
+languages: [Python, JavaScript, SQL, Bash]
+```
 
-| Project | What it is | Stack |
+## 🛡 Security
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [log-sentinel](https://github.com/aitanibadova-commits/log-sentinel)
+Finds brute force, password spraying, compromised logins, web scanners, SQLi / XSS / path traversal / Log4Shell
+in SSH and nginx logs. Streams gigabyte logs, live `watch` mode, HTML / JSON reports, CI-friendly exit codes.
+
+`Python` `zero deps` `blue team` `26 tests`
+
+</td>
+<td width="50%" valign="top">
+
+### [taskflow-api](https://github.com/aitanibadova-commits/taskflow-api)
+Team task API built security-first: JWT access + refresh tokens with global revoke, scrypt hashing,
+timing-safe login, per-project roles, 404-not-403 against enumeration, token-bucket rate limiting.
+
+`FastAPI` `SQLAlchemy 2` `PostgreSQL` `Docker`
+
+</td>
+</tr>
+</table>
+
+## ⚙️ Systems & backend
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [mini-redis](https://github.com/aitanibadova-commits/mini-redis)
+A Redis-compatible database from scratch on asyncio: RESP protocol, 50+ commands, TTL with active expiry,
+transactions, pub/sub, append-only persistence with rewrite. Works with the real `redis-cli`.
+
+`Python` `asyncio` `networking` `38 tests`
+
+</td>
+<td width="50%" valign="top">
+
+### [ai-academy](https://github.com/aitanibadova-commits/ai-academy)
+Learning platform: 10 courses, 170+ lessons with quizzes and audio, RU/EN, accounts,
+progress sync, offline mode. Deployed on Cloudflare and Netlify.
+
+`JavaScript` `Node.js` `Cloudflare D1` `PWA`
+
+</td>
+</tr>
+</table>
+
+## 🧰 Tools, bots & web
+
+| | Project | |
 |---|---|---|
-| [**ai-academy**](https://github.com/aitanibadova-commits/ai-academy) | Online learning platform: 10 courses, 170+ lessons with quizzes and audio, RU/EN, accounts and progress sync, offline mode | JavaScript · Node.js · SQLite/D1 · Cloudflare · Netlify |
-| [**telegram-notes-bot**](https://github.com/aitanibadova-commits/telegram-notes-bot) | Notes and reminders in Telegram, reminders survive restarts | Python · aiogram 3 · SQLite · Docker |
-| [**python-automation-toolkit**](https://github.com/aitanibadova-commits/python-automation-toolkit) | CLI to sort folders, find duplicates, bulk rename files, summarize CSV | Python · pytest · GitHub Actions |
-| [**azn-converter**](https://aitanibadova-commits.github.io/azn-converter/) | Currency converter for the manat with live rates and offline mode, AZ/RU/EN | HTML · CSS · JavaScript |
-| [**task-board**](https://aitanibadova-commits.github.io/task-board/) | Kanban board with drag and drop, due dates, search, JSON export | HTML · CSS · JavaScript |
+| 🤖 | [telegram-notes-bot](https://github.com/aitanibadova-commits/telegram-notes-bot) | notes and reminders that survive restarts · aiogram 3, SQLite, Docker |
+| 🗂 | [python-automation-toolkit](https://github.com/aitanibadova-commits/python-automation-toolkit) | sort folders, find duplicates, bulk rename, summarize CSV |
+| ₼ | [azn-converter](https://aitanibadova-commits.github.io/azn-converter/) | manat converter with live rates, offline mode, AZ / RU / EN |
+| ✅ | [task-board](https://aitanibadova-commits.github.io/task-board/) | kanban board in plain JavaScript, drag and drop |
 
-### 🛠 Tech I use
+## 🛠 Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/asyncio-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="asyncio">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Telegram_Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
-### 📊 GitHub stats
+## 🐍 Activity
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aitanibadova-commits&show_icons=true&hide_border=true&theme=transparent&title_color=00B386&icon_color=00B386&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aitanibadova-commits&layout=compact&hide_border=true&theme=transparent&title_color=00B386" alt="Top languages">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aitanibadova-commits/aitanibadova-commits/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aitanibadova-commits/aitanibadova-commits/output/snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/aitanibadova-commits/aitanibadova-commits/output/snake-dark.svg">
+</picture>
 
-### 💬 Open to
+---
 
-Freelance projects, Telegram bots, landing pages and automation scripts. Feel free to open an issue in any repo or reach out.
+<p align="center"><sub>Open to freelance: security audits of logs, backends and APIs, Telegram bots, automation. Open an issue in any repo to reach me.</sub></p>
