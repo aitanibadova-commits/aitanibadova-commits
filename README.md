@@ -6,6 +6,8 @@
   <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-18-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
   <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
   <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
+  <a href="https://t.me/cyber0_0M"><img src="https://img.shields.io/badge/Telegram-@cyber0__0M-26A5E4?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
+  <a href="mailto:aitanibadova@gmail.com"><img src="https://img.shields.io/badge/email-aitanibadova%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="email"></a>
 </p>
 
 ```yaml
@@ -207,6 +209,18 @@ progress sync, offline mode. Deployed on Cloudflare and Netlify.
   <img alt="contribution snake" src="https://raw.githubusercontent.com/aitanibadova-commits/aitanibadova-commits/output/snake-dark.svg">
 </picture>
 
+## 💼 Work with me
+
+| What I do | Examples |
+|---|---|
+| **Suspicious file and malware triage** | Office macros, PDFs, scripts and executables analyzed statically and in emulation, with a written report |
+| **Security review of backends and APIs** | Authentication, roles, rate limiting, injection risks, secrets, logging |
+| **Log and traffic analysis** | Finding brute force, scans and intrusions in server logs and packet captures |
+| **Detection engineering** | YARA and Sigma rules with tests, tuned to your environment |
+| **Python backends, bots and automation** | FastAPI services, Telegram bots, scripts that save hours |
+
+**Contact:** Telegram [@cyber0_0M](https://t.me/cyber0_0M) · [aitanibadova@gmail.com](mailto:aitanibadova@gmail.com)
+
 ---
 
-<p align="center"><sub>Open to freelance: security audits of logs, backends and APIs, Telegram bots, automation. Open an issue in any repo to reach me.</sub></p>
+<p align="center"><sub>Open to freelance and remote work.</sub></p>
