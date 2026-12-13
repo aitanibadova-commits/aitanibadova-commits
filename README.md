@@ -3,10 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-18-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
+  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-21-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
   <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
   <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
   <a href="https://t.me/cyber0_0M"><img src="https://img.shields.io/badge/Telegram-@cyber0__0M-26A5E4?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
+  <a href="https://aitanibadova-commits.github.io"><img src="https://img.shields.io/badge/blog-reverse%20engineering%20notes-bc8cff?style=flat-square&labelColor=0d1117" alt="blog"></a>
   <a href="mailto:aitanibadova@gmail.com"><img src="https://img.shields.io/badge/email-aitanibadova%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="email"></a>
 </p>
 
@@ -17,6 +18,7 @@ focus:
   - detecting attacks in logs and traffic
   - reverse engineering: disassembly, emulation, binary diffing
   - static analysis of malicious documents and executables
+  - detection rules (YARA, Sigma) with tests
   - secure REST APIs (auth, roles, rate limiting)
   - how databases and protocols work under the hood
   - bots and small tools that save people time
@@ -56,8 +58,8 @@ timing-safe login, per-project roles, 404-not-403 against enumeration, token-buc
 
 ### [x64dis](https://github.com/aitanibadova-commits/x64dis)
 x86-64 disassembler and CFG builder from scratch: legacy, SSE, VEX/AVX2, EVEX/AVX-512 and XOP decoding,
-ELF loader with PLT and `.eh_frame` discovery, jump-table recovery, Graphviz output.
-**99.999% agreement with objdump on 8.6M instructions.**
+ELF and Windows PE loaders (PLT / IAT imports, `.eh_frame` / `.pdata` discovery), jump-table recovery,
+Graphviz output. **99.995% agreement with objdump on 8.6M instructions.**
 
 `C++20` `table-driven decoder` `differential testing`
 
@@ -65,8 +67,8 @@ ELF loader with PLT and `.eh_frame` discovery, jump-table recovery, Graphviz out
 <td width="50%" valign="top">
 
 ### [x64emu](https://github.com/aitanibadova-commits/x64emu)
-User-mode emulator for analyzing untrusted code without running it: shellcode and static ELF,
-intercepted Linux syscalls, decoding stages of packed payloads captured as layers.
+User-mode emulator for analyzing untrusted code without running it: shellcode, static ELF and
+**Windows PE** (TEB/PEB, loader lists, fake DLLs, ~250 hooked APIs), decoded stages captured as layers.
 Semantics checked against the real CPU on ~680k random executions.
 
 `C++20` `emulation` `unpacking` `sandbox`
@@ -94,7 +96,38 @@ zip bombs, encoded PowerShell, PE/ELF triage. Own DEFLATE, MS-OVBA, MD5/SHA; fuz
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [triage-lab](https://github.com/aitanibadova-commits/triage-lab)
+One report for a suspicious file from all of the above: static analysis, YARA, disassembly and emulation,
+with an explainable score. CLI plus a hardened FastAPI service in a read-only Docker container.
+
+`Python` `FastAPI` `Docker` `pipeline`
+
+</td>
+<td width="50%" valign="top">
+
+### [detection-rules](https://github.com/aitanibadova-commits/detection-rules)
+17 YARA and 10 Sigma rules (ATT&CK-tagged), each tested on samples, near misses and ~1,500 benign
+system files. Sigma converted to Splunk and Elasticsearch in CI.
+
+`YARA` `Sigma` `detection engineering`
+
+</td>
+</tr>
 </table>
+
+Every tool above ships **prebuilt static binaries for Linux and Windows** on its Releases page, and every
+repository runs CodeQL and Dependabot.
+
+## ✍️ Writing
+
+Notes on how these tools work, at [aitanibadova-commits.github.io](https://aitanibadova-commits.github.io):
+
+- [Testing a disassembler against objdump, 8.6 million instructions at a time](https://aitanibadova-commits.github.io/posts/testing-a-disassembler-against-objdump.html)
+- [Finding the patched function in two stripped binaries](https://aitanibadova-commits.github.io/posts/finding-the-patched-function-in-stripped-binaries.html)
+- [Emulating Windows without Windows: TEB, PEB and fake DLLs in x64emu](https://aitanibadova-commits.github.io/posts/emulating-windows-without-windows.html)
 
 ## 🧬 Security tools in C++
 
