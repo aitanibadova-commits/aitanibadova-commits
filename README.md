@@ -63,6 +63,12 @@ security headers, and secrets anywhere in git history (masked in the report, fal
 </td>
 <td width="50%" valign="top">
 
+### [linux-hardening-handbook](https://github.com/aitanibadova-commits/linux-hardening-handbook)
+Step-by-step hardening of an Ubuntu / Debian server: SSH, nftables, sysctl, auditd, systemd sandboxing,
+fail2ban, backups and incident response. Configs validated in CI, read-only `audit.sh` checks it all.
+
+`Bash` `hardening` `guide`
+
 </td>
 </tr>
 </table>
@@ -190,12 +196,6 @@ NIST / RFC vectors, signed baselines, parallel hashing, setuid / world-writable 
 </td>
 </tr>
 </table>
-
-## 📘 Guides
-
-### [linux-hardening-handbook](https://github.com/aitanibadova-commits/linux-hardening-handbook)
-A step-by-step guide to securing an Ubuntu / Debian server: SSH, nftables, sysctl, auditd, systemd sandboxing,
-fail2ban, backups and incident response, with configs validated in CI and a read-only `audit.sh` that checks it all.
 
 ## ⚙️ Systems & backend
 
