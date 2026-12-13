@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-14-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
+  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-18-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
   <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
   <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
 </p>
@@ -13,6 +13,8 @@ name: Maga
 role: Cybersecurity engineer & Python backend developer
 focus:
   - detecting attacks in logs and traffic
+  - reverse engineering: disassembly, emulation, binary diffing
+  - static analysis of malicious documents and executables
   - secure REST APIs (auth, roles, rate limiting)
   - how databases and protocols work under the hood
   - bots and small tools that save people time
@@ -39,6 +41,54 @@ Team task API built security-first: JWT access + refresh tokens with global revo
 timing-safe login, per-project roles, 404-not-403 against enumeration, token-bucket rate limiting.
 
 `FastAPI` `SQLAlchemy 2` `PostgreSQL` `Docker`
+
+</td>
+</tr>
+</table>
+
+## 🔬 Reverse engineering & malware analysis
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [x64dis](https://github.com/aitanibadova-commits/x64dis)
+x86-64 disassembler and CFG builder from scratch: legacy, SSE, VEX/AVX2, EVEX/AVX-512 and XOP decoding,
+ELF loader with PLT and `.eh_frame` discovery, jump-table recovery, Graphviz output.
+**99.999% agreement with objdump on 8.6M instructions.**
+
+`C++20` `table-driven decoder` `differential testing`
+
+</td>
+<td width="50%" valign="top">
+
+### [x64emu](https://github.com/aitanibadova-commits/x64emu)
+User-mode emulator for analyzing untrusted code without running it: shellcode and static ELF,
+intercepted Linux syscalls, decoding stages of packed payloads captured as layers.
+Semantics checked against the real CPU on ~680k random executions.
+
+`C++20` `emulation` `unpacking` `sandbox`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [cfgdiff](https://github.com/aitanibadova-commits/cfgdiff)
+Structural binary diffing for patch analysis: matches functions of two builds even when stripped
+(MD index, normalized hashes, call-graph propagation) and shows the instructions a fix added.
+**99.85% precision on stripped Lua releases.**
+
+`C++20` `patch diffing` `BinDiff-style`
+
+</td>
+<td width="50%" valign="top">
+
+### [filescope](https://github.com/aitanibadova-commits/filescope)
+Static analyzer for suspicious files: VBA macro extraction from OLE2/OOXML, PDF JavaScript and embedded files,
+zip bombs, encoded PowerShell, PE/ELF triage. Own DEFLATE, MS-OVBA, MD5/SHA; fuzzed under ASan.
+
+`C++20` `malware triage` `no dependencies`
 
 </td>
 </tr>
