@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-21-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
+  <a href="https://github.com/aitanibadova-commits?tab=repositories"><img src="https://img.shields.io/badge/repositories-22-00d4a0?style=flat-square&labelColor=0d1117" alt="repositories"></a>
   <img src="https://img.shields.io/badge/focus-security%20%C2%B7%20backend-38bdf8?style=flat-square&labelColor=0d1117" alt="focus">
   <img src="https://img.shields.io/badge/open%20to-freelance-3fb950?style=flat-square&labelColor=0d1117" alt="open to freelance">
   <a href="https://t.me/cyber0_0M"><img src="https://img.shields.io/badge/Telegram-@cyber0__0M-26A5E4?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>
@@ -45,6 +45,23 @@ Team task API built security-first: JWT access + refresh tokens with global revo
 timing-safe login, per-project roles, 404-not-403 against enumeration, token-bucket rate limiting.
 
 `FastAPI` `SQLAlchemy 2` `PostgreSQL` `Docker`
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [exposure-check](https://github.com/aitanibadova-commits/exposure-check)
+What your own domain and repositories reveal: SPF / DMARC / DKIM, hosts in certificate logs, TLS and
+security headers, and secrets anywhere in git history (masked in the report, false positives handled).
+
+`Python` `attack surface` `secret scanning`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
